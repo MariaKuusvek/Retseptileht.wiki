@@ -2,7 +2,7 @@ Tere tulemast tudengite retseptilehele!
 
 Veebisaidi eesmärk on pakkuda üliõpilastele ühte platvormi, kust tudengid leiavad taskukohaseid ja lihtsaid retsepte kodus ise tegemiseks.
 
-Tihti on retseptilehtedel selline probleem, et enne retsepti on kirjas pikk lugu, kuidas see retsept täpselt välja mõeldi. Meie arvame, et inimesed ei viitsi seda lugeda ja tahavad kohe retsepti kätte saada, nii et otsustasimegi teha retseptilehe, kus ei ole pikka juttu, vaid ainult oluline info. Veel üks asi, mida teised retseptilehed tihti ei tee, on see, et nad ei näita, kui palju toidu valmistamine maksab. Tudengitel on aga piiratud eelarve, nii et meie näitame oma veebilehel kasutajale hinnavahemiku, kui palju umbes toidu valmistamine maksab, et kasutajal oleks võimalikult lihtne ja ta ei peaks ise arvutama hakkama. Retseptid on sellised, mida saab teha, kui on vähe aega, vähe raha ja/või vähe oskuseid. Seega saab igaüks meie retseptilehe järgi toitu valmistada.
+Tihti on retseptilehtedel selline probleem, et enne retsepti on kirjas pikk lugu, kuidas see retsept täpselt välja mõeldi. Meie arvame, et inimesed ei viitsi seda lugeda ja tahavad kohe retsepti kätte saada, nii et otsustasimegi teha retseptilehe, kus ei ole pikka juttu, vaid ainult oluline info. Retseptid on sellised, mida saab teha, kui on vähe aega, vähe raha ja/või vähe oskuseid. Seega saab igaüks meie retseptilehe järgi toitu valmistada.
 
 Veebileht tutvustab ka meie ettevõttet. "About" lehel on leitav meie ettevõtte asukoht, meie sotsiaalmeedia lehed, ja kontaktandmed. Seal on ka võimalik saata meile sõnum, kui kasutaja tahab midagi küsida või lihtsalt tagasisidet anda.
 
