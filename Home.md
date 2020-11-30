@@ -1,8 +1,8 @@
 Teretulemast Tudengite Retseptilehele!
 
-
 Veebisaidi eesmärk on pakkuda üliõpilastele ühte platvormi, kus tudengid saavad lugeda kergeid ja kiireid retsepte mis saavad ise teha.
 
-Mida veebileht tutvustab või mis on selle lehe eesmärk?
-Kes on tiimiliikmed?
-Milline on tiimisisene tööjaotus?
+Tihti retsepti lehtedel on nihuke probleem, et nad ei anna sulle kohe retsepti, ja kirjutavad enne retsepti pikka loo, kuidas see retsept välja mõeldi. Meie veebileht eemaldab selle pikka teksti, ja lihtsalt näitab sulle kuidas retsepti teha. Veel üks asi mis teised retseptilehed tihti ei tee, on see et nad ei näita kui palju retsept maksab. Tudengid, kellel on eelarve, võivad arvata et see teeb nende töö raskemaks sest siis nad peavad ise arvutama kui palju maksab, et teha retsepti. Aga meie veebileht pakkub kasutajale hinnavahemiku, kui palju umbes maksaks et oleks võimalikult kerge kasutajale. Retseptid on nihukesed, et neid saab teha kui on vähe aega, kui on vähe raha, või vähe oskuseid. Et võimalikult palju inimesi saab kasutada meie lehte.
+Veebileht tutvustab ka meie ettevõttet. "About" lehel leiad meie ettevõtte asukohta, meie šotsiaalmeedia lehed, ja kontakt informatsiooni. Seal on ka võimalik saata meile kirja, kui tahad rohkem informatsiooni.
+
+Tiimis on 3 liiget. Pihla Järv, Joonatan Ehlvest ja Maria Küüsvek. Sest me kohe alguses saime aru et meie veebilehes on 3 põhiosa: Pealeht, Retseptilehed (Millel on kõigil umbes sama paigutus), ja About leht. Et alustamiseks, kõige kergem oli jaotada tööd niimodi, et igal tiimiliikmel on erinev leht, ja oma ette tegime igat lehte. See tähendas, et iga tiimiliige tegi oma html, css ja javascripti oma lehele. Siis kui aeglaselt hakkasid need lehed valmis saama, siis hakkasime ideid jagama teineteise lehtede kohta, ja hakkasime implementeerime erinevatele lehtedele funktisoone. Enne igat funktsiooni rakendamist pidasime omavahel nõu. Kui tiimiliige ei saanud hakkama mingi osaga, siis küsiti abi, ja aitasime teineteist. Meie koostöö oli hea, sest kõigil olid erinevad tugevused. Näiteks, mõned oskasid hästi kujundada lehte, mõned oskasid githubi hästi, ja mõned oskasid Javascripti, nii et saime koguaeg teineteist aidata.
